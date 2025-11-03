@@ -7,11 +7,11 @@
 
 <hr>
 
-## 3000套系统可挑选，获取链接：https://chaerspol.github.io/
+## 本项目获取地址：https://www.bishecode.com/product/251/
 
-<p size="5" color="red"><b>QQ【获取完整源码】：674456564</b></p>
+## 3000套系统可挑选，获取链接：https://www.bishecode.com/
 
-<p size="5" color="red"><b>QQ群【获取完整源码】：1058861570</b></p>
+## 本项目获取地址：https://www.bishecode.com/product/252/
 
 <hr>
 
@@ -89,10 +89,10 @@
  
  <hr>
 
-## 3000套系统可挑选，获取链接：https://chaerspol.github.io/
+## 本项目获取地址：https://www.bishecode.com/product/251/
 
-<p size="5" color="red"><b>QQ【获取完整源码】：674456564</b></p>
+## 3000套系统可挑选，获取链接：https://www.bishecode.com/
 
-<p size="5" color="red"><b>QQ群【获取完整源码】：1058861570</b></p>
+## 本项目获取地址：https://www.bishecode.com/product/252/
 
 <hr>
